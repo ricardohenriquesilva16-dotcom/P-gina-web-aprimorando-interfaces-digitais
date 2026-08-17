@@ -235,3 +235,152 @@ void loop() {
 </body>
 
 </html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📝 Minhas Tarefas</h1>
+
+        <div class="input-area">
+            <input type="text" id="tarefaInput" placeholder="Digite uma tarefa...">
+            <button onclick="adicionarTarefa()">Adicionar</button>
+        </div>
+
+        <ul id="listaTarefas"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #2575fc;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1259d1;
+}
+
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f2f2f2;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+li.concluida {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.remover {
+    background: #e74c3c;
+    padding: 6px 10px;
+}
+
+.remover:hover {
+    background: #c0392b;
+}function adicionarTarefa() {
+    const input = document.getElementById("tarefaInput");
+    const lista = document.getElementById("listaTarefas");
+
+    const texto = input.value.trim();
+
+    if (texto === "") {
+        alert("Digite uma tarefa!");
+        return;
+    }
+
+    const item = document.createElement("li");
+
+    item.innerHTML = `
+        <span>${texto}</span>
+        <button class="remover">Excluir</button>
+    `;
+
+    item.querySelector("span").addEventListener("click", function () {
+        item.classList.toggle("concluida");
+    });
+
+    item.querySelector(".remover").addEventListener("click", function () {
+        item.remove();
+    });
+
+    lista.appendChild(item);
+
+    input.value = "";
+    input.focus();
+}
+
+document.getElementById("tarefaInput").addEventListener("keypress", function(event) {
+    if (event.key === "Enter") {
+        adicionarTarefa();
+    }
+});article>
+    <img src="imagem-blog.png" 
+         alt="Descrição da imagem para acessibilidade">
+    <div>
+        <h2>
