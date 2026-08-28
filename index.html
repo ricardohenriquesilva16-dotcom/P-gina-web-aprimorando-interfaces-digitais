@@ -1,215 +1,94 @@
 
-<html lang="pt-BR">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Empatia e Cooperação</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #eef7f2;
-            color: 
-            333;
-            line-height: 1.6;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 40px auto;
-            background: #ffffff;
-            padding: 35px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        }img " " att"
-
-        h1 {
-            text-align: center;
-            color: #1b5e20;
-            margin-bottom: 20px;
-        }
-
-        p {
-            margin-bottom: 18px;
-            text-align: justify;
-        }
-
-        .conteudo {
-            background: #f4fbf6;
-            border-left: 6px solid #43a047;
-            padding: 20px;
-            border-radius: 8px;
-        }
-
-        ul {
-            margin: 15px 0 20px 25px;
-        }
-
-        li {
-            margin-bottom: 10px;
-        }
-
-        a {
-            display: inline-block;
-            text-decoration: none;
-            background: #2e7d32;
-            color: white;
-            padding: 10px 18px;
-            border-radius: 6px;
-            transition: 0.3s;
-        }
-
-        a:hover {
-            background: #1b5e20;
-        }
-    </style>
-</head>
-
-<body>
-
-    <div class="container">
-
-        <h1>Empatia e Cooperação</h1>
-
-        <p>
+        
             Empatia é a capacidade de compreender os sentimentos, as necessidades e as perspectivas das outras pessoas.
             Quando praticamos a empatia, fortalecemos os relacionamentos, promovemos o respeito e criamos ambientes mais
             acolhedores.
-        </p>
+        
 
         <div class="conteudo">
 
             <p>
                 A cooperação complementa a empatia ao incentivar pessoas a trabalharem juntas para alcançar objetivos
                 comuns. Em escolas, empresas e comunidades, colaborar significa compartilhar ideias, ouvir opiniões e
-                contribuir para soluções que beneficiem a todos.
-            </p>
+                contribuir para soluções que beneficiem a todos
+                Ouvir atentamente antes de responder.
+                Respeitar opiniões e diferenças.
+                Trabalhar em equipe com responsabilidade.
+                 Compartilhar conhecimentos e experiências.
+                Valorizar a ajuda mútua e a solidariedad
 
-            <ul>
-                <li>Ouvir atentamente antes de responder.</li>
-                <li>Respeitar opiniões e diferenças.</li>
-                <li>Trabalhar em equipe com responsabilidade.</li>
-                <li>Compartilhar conhecimentos e experiências.</li>
-                <li>Valorizar a ajuda mútua e a solidariedade.</li>
-            </ul>
+                 Carrega a biblioteca para controle do LCD
 
-            <a href="">Saiba mais</a>
-// Carrega a biblioteca para controle do LCD
-#include <LiquidCrystal.h> 
 
-// Define os pinos do Arduino conectados ao Display (RS, EN, D4, D5, D6, D7)
-LiquidCrystal lcd(12, 11, 5, 4, 3, 2); 
+void setup
 
-void setup() {
-  // Inicializa o display definindo 16 colunas e 2 linhas
-  lcd.begin(16, 2); 
+ 
   
-  // Limpa a tela por segurança
-  lcd.clear(); 
+   Limpa a tela por segurança
+  lcd.clear
   
-  // Posiciona o cursor na primeira coluna (0) e primeira linha (0)
-  lcd.setCursor(0, 0); 
-  lcd.print("Ola, Mundo!"); 
+   Posiciona o cursor na primeira coluna
+  lcd.setCursor
+  lcd.print("Ola, Mundo!
   
-  // Posiciona o cursor na primeira coluna (0) e segunda linha (1)
-  lcd.setCursor(0, 1); 
-  lcd.print("Display Ativo"); 
+   Posiciona o cursor na primeira 
+  lcd.setCursor
 }
 
-void loop() {
-  // O texto fixo permanece na tela sem necessidade de repetição no loop
-}
-// Carrega a biblioteca para controle do LCD
-#include <LiquidCrystal.h> 
-
-// Define os pinos do Arduino conectados ao Display (RS, EN, D4, D5, D6, D7)
-LiquidCrystal lcd(12, 11, 5, 4, 3, 2); 
-
-void setup() {
-  // Inicializa o display definindo 16 colunas e 2 linhas
-  lcd.begin(16, 2); 
-  
-  // Limpa a tela por segurança
-  lcd.clear(); 
-  
-  // Posiciona o cursor na primeira coluna (0) e primeira linha (0)
-  lcd.setCursor(0, 0); 
-  lcd.print("Ola, Mundo!"); 
-  
-  // Posiciona o cursor na primeira coluna (0) e segunda linha (1)
-  lcd.setCursor(0, 1); 
-  lcd.print("Display Ativo"); 
-}
-
-void loop() {
-  // O texto fixo permanece na tela sem necessidade de repetição no loop
+void loop
+   O texto fixo permanece na tela sem necessidade de repetição no loop
 }
 #include <LiquidCrystal.h> 
 
-// Define os pinos do Arduino conectados ao Display (RS, EN, D4, D5, D6, D7)
-LiquidCrystal lcd(12, 11, 5, 4, 3, 2); 
+ Define os pinos do Arduino conectados ao Display 
+LiquidCrystal lcd
 
 void setup() {
-  // Inicializa o display com 16 colunas e 2 linhas
+   Inicializa o display com 16 colunas e 2 linhas
   lcd.begin(16, 2); 
-  lcd.clear(); 
+  lcd.clear
   
-  // Escreve o cabeçalho na primeira linha
+  Escreve o cabeçalho na primeira linha
   lcd.setCursor(0, 0); 
-  lcd.print("  COPA DO MUNDO "); 
+  lcd("  COPA DO MUNDO "); 
   
-  // Escreve o placar inicial na segunda linha
+   Escreve o placar inicial na segunda linha
   lcd.setCursor(0, 1); 
   lcd.print(" BRA 2 X 1 ARG "); 
 }
 
-void loop() {
-  // O placar permanece fixo na tela
-}
-#include <LiquidCrystal.h>
+void loop
+   O placar permanece fixo na tela
 
-// Configuração dos pinos do display (RS, EN, D4, D5, D6, D7)
-LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
+include <LiquidCrystal.h>
 
-// 
-  B11011
+ Configuração dos pinos do display 
+LiquidCrystal lcd
+
+
+  
 };
-
-// Desenho da base da Torre Eiffel
+ Desenho da base da Torre Eiffel
 byte baseTorre[8] = {
-  B11011,
-  B10001,
-  B10001,
-  B11011,
-  B11011,
-  B11111,
-  B10001,
-  B10001
 };
 
 void setup() {
   lcd.begin(16, 2);
   lcd.clear();
 
-  // Salva os desenhos personalizados na memória do display
+   Salva os desenhos personalizados na memória do display
   lcd.createChar(0, topoTorre);
   lcd.createChar(1, baseTorre);
 
-  // Primeira Linha: Nome do time centralizado
+   Primeira Linha: Nome do time centralizado
   lcd.setCursor(4, 0);
   lcd.print("PARIS SG");
 
-  // Segunda Linha: Escudo estilizado e slogan histórico ("Ici c'est Paris")
+   Segunda Linha: Escudo estilizado e slogan histórico ("Ici c'est Paris")
   lcd.setCursor(0, 1);
   lcd.print("[");
-  lcd.write(byte(0)); // Desenha o topo da torre dentro do escudo
+  lcd.write(byte(0)); Desenha o topo da torre dentro do escudo
   lcd.print("]");
   
   lcd.setCursor(4, 1);
@@ -217,7 +96,7 @@ void setup() {
 }
 
 void loop() {
-  // O tema do Paris permanece estático na tela
+   O tema do Paris permanece estático na tela
 }
 
         </div>
@@ -257,81 +136,48 @@ void loop() {
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.container {
-    background: white;
-    width: 90%;
-    max-width: 500px;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+body 
 }
 
 h1 {
     text-align: center;
-    margin-bottom: 25px;
-    color: #333;
+    margin-bottom: 
+    color: 
 }
 
 .input-area {
-    display: flex;
-    gap: 10px;
+    display: 
+    gap: 
 }
 
 input {
     flex: 1;
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    font-size: 16px;
+    padding: 
+    border: 1px solid ccc;
+    border-radius:
+    font-size: 
 }
 
 button {
-    padding: 12px 18px;
+    padding: 
     border: none;
-    border-radius: 8px;
-    background: #2575fc;
+    border-radius: 
+    background: 
     color: white;
     cursor: pointer;
     font-weight: bold;
-}
 
-button:hover {
-    background: #1259d1;
-}
-
-ul {
-    list-style: none;
-    margin-top: 20px;
-}
-
-li {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #f2f2f2;
-    padding: 12px;
-    margin-bottom: 10px;
-    border-radius: 8px;
 }
 
 li.concluida {
     text-decoration: line-through;
-    color: #888;
+    color: 
 }
 
 .remover {
-    background: #e74c3c;
-    padding: 6px 10px;
+    background: 
+    padding: 
 }
 
 .remover:hover {
-    background: #c0
+    background: 
